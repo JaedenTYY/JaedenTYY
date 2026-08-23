@@ -18,7 +18,6 @@ When I'm not pushing commits, I'm behind a mixing desk doing live sound, coachin
 | **Drip & Brew** | Dual-mode café POS + storefront PWA | Zero SaaS cost · live in production | `Nuxt 3` `Supabase` `Meta API` |
 | **People** | Church CRM backbone — REST API connecting all systems | Single source of truth for ~100 members | `Next.js` `Supabase` |
 | **Axiom** | Self-hosted church scheduling (Planning Center alternative) | Fully replacing a paid subscription | `Vue 3` `Kotlin/Quarkus` `pgvector` |
-| **iLabs Passport** | Student ops tool for Sunway iLabs replacing Smartsheet + Looker Studio | Target: Aug 2026 | `Next.js 14` `Flask` `Supabase` |
 
 ---
 
